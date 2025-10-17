@@ -34,5 +34,12 @@ public class Student {
         this.tech = tech;
     }
 
-
+    @Override
+    public String toString() {
+        return "Student{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", tech='" + tech + '\'' +
+                '}';
+    }
 }
